@@ -39,10 +39,10 @@ h1 { font-size: clamp(2.3rem, 4.6vw, 4.4rem); line-height: 1.03; font-weight: 70
 
 .board { position: relative; aspect-ratio: 1 / .92; }
 .board img { position: absolute; box-shadow: 0 1px 2px rgb(22 32 43 / .25), 0 14px 30px -12px rgb(22 32 43 / .4); }
-.b-banner { width: 86%; right: 0; top: 0; }
-.b-sign { width: 37%; left: 0; top: 31%; }
-.b-cal { width: 33%; right: 3%; top: 38%; }
-.b-box { width: 44%; left: 30%; bottom: 0; }
+.b-crest { width: 56%; right: 0; top: 0; }
+.b-sign { width: 40%; left: 2%; top: 7%; }
+.b-cal { width: 29%; right: 4%; top: 55%; }
+.b-box { width: 48%; left: 13%; bottom: 0; }
 
 .project { padding: clamp(3.5rem, 7vw, 6rem) var(--side); border-top: 1px solid var(--line); }
 .intro { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 1.25rem clamp(2rem, 5vw, 5rem); margin-bottom: clamp(2.75rem, 5vw, 4rem); }
